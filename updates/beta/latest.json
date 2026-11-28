@@ -1,10 +1,10 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.5.1",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.1-win-x64.msi",
-  "sha256": "2B4F9C934E6E65C511FC12E4261FC0283B7031B2A5CEAF143AF119DD4E959A87",
-  "size": 85790720,
-  "notes": "E-Sys MAX 5.5.1\n\n- Toolbar: drag a button along the toolbar to move it (the order is kept), drag it off the toolbar to unpin it, or drag a tool from the E-Sys MAX menu onto the toolbar to pin it there.\n- Unpinning a toolbar button now asks first, so it is not done by mistake.\n- The E-Sys MAX menu is sorted into groups (Read the car, Code and flash, Backup and recovery, Learn) with small headings and icons; a tool on the toolbar is not listed twice.\n- After a full backup the SVT on the Coding page looks like a fresh read again: every module folded, nothing selected.\n- The battery badge shows the voltage again right after E-Sys connects to an F10 (one-connection gateway), instead of \u0022KL30 --\u0022 for up to 20 seconds.\n- Car-writing tools load after several updates in one day (the toolbar was empty until the next day).\n- Everything from 5.5.0: MAX Practice with 41 lessons, Open Connection checks the right car series, stronger protection.",
+  "version": "5.5.2",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.2-win-x64.msi",
+  "sha256": "421EA5DA151A89B92FE0ABD8D4EB8C17C912716A459023E1C8D95B3D964E14E6",
+  "size": 85483520,
+  "notes": "E-Sys MAX 5.5.2\n\n- Clearing faults right after a coding no longer stops with \u0022E-Sys MAX started reading the battery\u0022: it waits the few seconds for the reading and then clears.\n- Toolbar drag: the faint copy follows just beside the pointer and always goes away (also after Escape or switching windows); letting a menu line go over the open menu just clicks it.\n- The Wi-Fi note in the connection check shows the folder path correctly in every language.\n- MAX Practice: a file check that fails now says \u0022not verified\u0022 instead of staying on \u0022checking\u0022.\n- Everything from 5.5.1: drag-and-drop toolbar, grouped E-Sys MAX menu, battery badge right after an F10 connects.",
   "published": "2026-11-28",
   "minimumVersion": "5.3.1",
   "channel": "beta"
