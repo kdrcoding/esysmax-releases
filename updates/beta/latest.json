@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.5.2",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.2-win-x64.msi",
-  "sha256": "421EA5DA151A89B92FE0ABD8D4EB8C17C912716A459023E1C8D95B3D964E14E6",
-  "size": 85483520,
-  "notes": "E-Sys MAX 5.5.2\n\n- Clearing faults right after a coding no longer stops with \u0022E-Sys MAX started reading the battery\u0022: it waits the few seconds for the reading and then clears.\n- Toolbar drag: the faint copy follows just beside the pointer and always goes away (also after Escape or switching windows); letting a menu line go over the open menu just clicks it.\n- The Wi-Fi note in the connection check shows the folder path correctly in every language.\n- MAX Practice: a file check that fails now says \u0022not verified\u0022 instead of staying on \u0022checking\u0022.\n- Everything from 5.5.1: drag-and-drop toolbar, grouped E-Sys MAX menu, battery badge right after an F10 connects.",
-  "published": "2026-11-28",
+  "version": "5.5.4",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.4-win-x64.msi",
+  "sha256": "C76882907AC43927471681E150DBFD2162146768F22A0758FDBEEE9174ED607C",
+  "size": 85352448,
+  "notes": "E-Sys MAX 5.5.4\n\n- Fault codes: the OBD-II code now shows on V8 engine (DME) faults too.\n- MAX Practice 2.0.16 with lesson 42 \u0022Order coding from a coder\u0022; the MAX Practice button shows \u0022Starting...\u0022 at once and never starts it twice.\n- Code them for me: a module part with no coding for the changed order now stops that module instead of being skipped.\n- Faster, steadier E-Sys screen: names and fault texts open without holding E-Sys, and odd lines no longer break the whole list.\n- Code several changes can no longer open twice; closed windows free their memory.\n- Every question button is translated; NCD editor labels fit in every language.\n- Free Demo: the button is now called Free Demo.\n- Cleaner look: crisp icons, soft scroll edges, no clipped boxes.\n- Many smaller fixes for the licence, clock and update steps.",
+  "published": "2026-11-29",
   "minimumVersion": "5.3.1",
   "channel": "beta"
 }
