@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.5.4",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.4-win-x64.msi",
-  "sha256": "C76882907AC43927471681E150DBFD2162146768F22A0758FDBEEE9174ED607C",
-  "size": 85352448,
-  "notes": "E-Sys MAX 5.5.4\n\n- Fault codes: the OBD-II code now shows on V8 engine (DME) faults too.\n- MAX Practice 2.0.16 with lesson 42 \u0022Order coding from a coder\u0022; the MAX Practice button shows \u0022Starting...\u0022 at once and never starts it twice.\n- Code them for me: a module part with no coding for the changed order now stops that module instead of being skipped.\n- Faster, steadier E-Sys screen: names and fault texts open without holding E-Sys, and odd lines no longer break the whole list.\n- Code several changes can no longer open twice; closed windows free their memory.\n- Every question button is translated; NCD editor labels fit in every language.\n- Free Demo: the button is now called Free Demo.\n- Cleaner look: crisp icons, soft scroll edges, no clipped boxes.\n- Many smaller fixes for the licence, clock and update steps.",
-  "published": "2026-11-29",
+  "version": "5.5.5",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.5-win-x64.msi",
+  "sha256": "A57D2423FAFF8316E8459D962A5E9293AB92B6B343275A643D7E9DB113DB3D6D",
+  "size": 85618688,
+  "notes": "E-Sys MAX 5.5.5\n\n- Activation code: the button is now called \u0022Enter activation code\u0022; the box shows the code\u0027s shape (EMXA-XXXX-XXXX-XXXX), puts in the dashes by itself and says at once when a letter is wrong.\n- Paste your whole order e-mail or Telegram message into the box: only the code goes in.\n- The first screen has a Copy button for the code that identifies your computer.\n- Side bar icons: calmer outline and richer colours in the dark look.\n- Many smaller fixes.",
+  "published": "2026-11-30",
   "minimumVersion": "5.3.1",
   "channel": "beta"
 }
