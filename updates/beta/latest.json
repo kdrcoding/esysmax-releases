@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.5.6",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.6-win-x64.msi",
-  "sha256": "431993236362BFCC670502BDBB2971356C4237FA45A460AA9480045DCB3EF9F8",
-  "size": 85884928,
-  "notes": "E-Sys MAX 5.5.6\n\n- FDL extract (from FA): inside E-Sys (E-Sys MAX \u003E FDL extract) and in NCD compare, see which coding values your car really changed from its factory order. It waits while E-Sys is busy and tells you when the module was flashed since the first read.\n- MAX Account: your picture and first name in the title bar; a click shows your card with name, flag, place and car, and Open MAX Account opens your account already signed in.\n- Licence messages are now one short line with what to do, and a lost connection during a check no longer leaves a paid PC asking for recovery. If it ever does, Home shows one button to fix it.\n- Installing over an older version cleans up what old versions left behind.\n- PSdZData menu: every pack\u0027s version shows; the iX3 Long (NA06) is named and drawn.\n- Garage cards: the tooltip shows only the short VIN.\n- Sheet Maker and NCD compare: clearer names for unnamed bytes; the default folder follows a OneDrive-moved Documents folder.\n- Many smaller fixes.",
-  "published": "2026-12-02",
+  "version": "5.5.8",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.8-win-x64.msi",
+  "sha256": "99836192C78D916C1C4359E2E07BE0BACA8050186F7932C962364B18208A6DDA",
+  "size": 85987328,
+  "notes": "E-Sys MAX 5.5.8\n\n- Title bar: your MAX Account name and the screenshot code show right away at start, no more waiting for them.\n- E-Sys 26.10 supported and recommended. If a PSdZData pack needs a newer Java than your E-Sys has, E-Sys MAX tells you before you start.\n- Fault codes: more ISTA fault texts, and engine faults also show their OBD-II code.\n- More coding names, including CAFD 000108a9.\n- Demo on a licensed PC: switching to the full E-Sys MAX is smoother after a licence is bought or picked up.\n- Many smaller fixes.",
+  "published": "2026-12-03",
   "minimumVersion": "5.3.1",
   "channel": "beta"
 }
