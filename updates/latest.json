@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.5.8",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.8-win-x64.msi",
-  "sha256": "99836192C78D916C1C4359E2E07BE0BACA8050186F7932C962364B18208A6DDA",
-  "size": 85987328,
-  "notes": "E-Sys MAX 5.5.8\n\nNew\n- FDL extract (from FA): inside E-Sys (E-Sys MAX \u003E FDL extract) and in NCD compare, see which coding values your car really changed from its factory order.\n- MAX Account: your picture, first name and screenshot code show in the title bar right away at start; a click shows your card and opens your account already signed in.\n- E-Sys 26.10 supported and recommended. If a PSdZData pack needs a newer Java than your E-Sys has, E-Sys MAX tells you before you start.\n- Activation code: the box shows the code\u0027s shape, puts in the dashes by itself, and takes a whole pasted order e-mail or Telegram message (only the code goes in).\n\nImproved\n- Fault codes: more ISTA fault texts, and engine faults also show their OBD-II code.\n- More coding names, including CAFD 000108a9; the iX3 Long (NA06) is named and drawn.\n- PSdZData menu: every pack\u0027s version shows.\n- Code them for me, Code several changes and Insert signed NCD: safer checks so a module is only reported coded when it really was.\n- Backups: a module that does not answer is named in the backup notes instead of the backup saying Done.\n- Licence messages are one short line with what to do; a short internet drop no longer interrupts a paid PC.\n- Installing over an older version cleans up what old versions left behind.\n- Garage cards, Sheet Maker and NCD compare: clearer names and tooltips; the default folder follows a OneDrive-moved Documents folder.\n- Calmer side bar icons in the dark look.\n- Security and stability improvements, and many small fixes.\n\nYour licence and settings stay the same after updating.\n\nThank you for using E-Sys MAX.",
-  "published": "2026-12-03",
+  "version": "5.5.9",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.9-win-x64.msi",
+  "sha256": "77443F80D5FF14B8CF089F167A950DC69B2C8C631CA3B2232FCC06FC2737AB8A",
+  "size": 86073344,
+  "notes": "E-Sys MAX 5.5.9\n\nNew\n- Settings on one page, in a clear order, with Backups \u0026 storage first. Changes are saved at once, and Backups shows when the newest copy was saved.\n- Badges: 157 badges, including weeks, months, years and comebacks, and a few nearly impossible specials. Each badge says what it counts and how far you are.\n\nImproved\n- E-Sys starts smoother: it no longer stops for a moment right after it starts while the setting names load. They now load in the background.\n- E-Sys messages: the start notices about long flashes (WAVE-11) and a newer E-Sys version now say in plain words that nothing is wrong, and 14 more E-Sys messages get plain help (a stopped job, an SVT that must be updated, the 64-bit E-Sys, open a TAL or FSC file first and more).\n- Launch list: versions that are ready to code show Ready in green. A version that needs attention says what to check (PSdZData or Java), and one click opens the fix. One folder is listed only once.\n- Car connection check: clearer words, and Check again is the main button.\n- Clearer launcher texts all around, and many small fixes.\n\nYour licence and settings stay the same after updating.\n\nThank you for using E-Sys MAX.",
+  "published": "2026-12-04",
   "minimumVersion": "5.3.1",
   "channel": "main"
 }
