@@ -1,10 +1,10 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.6.0",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.0-win-x64.msi",
-  "sha256": "F87640E0BAB0C434AF60D2741D125C367CF86687EEF22AF4DDF8564D0D2C4E86",
-  "size": 83144704,
-  "notes": "E-Sys MAX 5.6.0\n\n- New Settings: a short list (Backups \u0026 storage, General, Updates, Privacy, Shortcuts). Each opens on its own page, so it fits a laptop screen.\n- One Look choice for E-Sys and E-Sys MAX: both dark, both light, or each its own.\n- Tooltips on the small icon buttons (like the wrench and \u00B7\u00B7\u00B7) show their words again instead of boxes.\n- The NCD compare window\u0027s Send to sheet maker menu matches the rest of E-Sys MAX.\n- Car connection check: finds an E-Sys version the Windows Firewall blocks even when other versions are allowed, and fixes it in one click.\n- \u0022No car found\u0022 in E-Sys now points to the firewall fix when the cable is in but no car answers.\n- Home\u0027s cable check turns amber when the firewall does not let every E-Sys version in, before you start E-Sys.\n- Better for screen readers: icons are skipped, and the car list and setup checks have names.\n- Many smaller fixes.",
+  "version": "5.6.1",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.1-win-x64.msi",
+  "sha256": "637969E70B75CD7A6B2C1417A6267F0DCA1D51C689106F36BC781E3D0009A3A7",
+  "size": 83255296,
+  "notes": "- MAX Account: a licence with no e-mail can now add one right in E-Sys MAX (we e-mail you a 6-digit code), then MAX Account opens.\n- MAX Practice starts on PCs with UAC turned off.\n- Home\u0027s cable check no longer names the firewall on a PC without E-Sys.\n- Firewall fix is safer with several E-Sys versions: if one step fails, the other versions keep their rules.\n- No false firewall warning when the car\u0027s network is set to Private, or when you blocked E-Sys only on Wi-Fi.\n- The Demo banner\u0027s lock icon is read out by screen readers again.\n- Settings \u003E Look is now just E-Sys MAX\u0027s own look (Dark or Light). E-Sys\u0027s look stays on the Light | Dark switch on Home.\n- E-Sys MAX now explains three more E-Sys messages: a restart needed for a change, no diagnosis address, and car not found.\n- Codes, IDs and car addresses typed on a Japanese, Chinese or Korean keyboard are now accepted.\n- A recovery code pasted over two lines now works in the licence window too.\n- In E-Sys, FA codes, quick scripts, colours and car searches typed on those keyboards work too.\n- A folder pasted with quotes (Explorer\u0027s Copy as path) is accepted in Install settings.\n- Many smaller fixes.",
   "published": "2026-12-04",
   "minimumVersion": "5.5.4",
   "channel": "beta"
