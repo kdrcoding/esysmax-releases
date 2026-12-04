@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.5.8",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.8-win-x64.msi",
-  "sha256": "99836192C78D916C1C4359E2E07BE0BACA8050186F7932C962364B18208A6DDA",
-  "size": 85987328,
-  "notes": "E-Sys MAX 5.5.8\n\n- Title bar: your MAX Account name and the screenshot code show right away at start, no more waiting for them.\n- E-Sys 26.10 supported and recommended. If a PSdZData pack needs a newer Java than your E-Sys has, E-Sys MAX tells you before you start.\n- Fault codes: more ISTA fault texts, and engine faults also show their OBD-II code.\n- More coding names, including CAFD 000108a9.\n- Demo on a licensed PC: switching to the full E-Sys MAX is smoother after a licence is bought or picked up.\n- Many smaller fixes.",
-  "published": "2026-12-03",
+  "version": "5.5.9",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.9-win-x64.msi",
+  "sha256": "77443F80D5FF14B8CF089F167A950DC69B2C8C631CA3B2232FCC06FC2737AB8A",
+  "size": 86073344,
+  "notes": "E-Sys MAX 5.5.9\n\n- Settings on one page, in a clear order, with Backups \u0026 storage first. Changes are saved at once, and the Backups section shows when the newest copy was saved.\n- Badges: 157 badges now, including weeks, months, years and comebacks, and a few nearly impossible specials. Each badge says what it counts and how far you are.\n- Launch list: versions that are ready to code show Ready in green; information notes stay in the tooltip. A version that needs attention says what to check (PSdZData or Java), and one click opens the fix.\n- Launch list: one folder is listed only once, and two copies of the same version show their folder names.\n- Car connection check: clearer words, and Check again is the main button.\n- Clearer launcher texts all around.\n- E-Sys\u0027s start notices about long flashes (WAVE-11) and a newer E-Sys version now say in plain words that nothing is wrong, and 14 more E-Sys messages get plain help (a stopped job, an SVT that must be updated, the TLS keys question, the 64-bit E-Sys, open a TAL or FSC file first and more).\n- E-Sys no longer stops for a moment right after it starts while the setting names load: they now load in the background.\n- Many smaller fixes.",
+  "published": "2026-12-04",
   "minimumVersion": "5.3.1",
   "channel": "beta"
 }
