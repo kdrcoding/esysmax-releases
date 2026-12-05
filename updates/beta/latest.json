@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.6.1",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.1-win-x64.msi",
-  "sha256": "637969E70B75CD7A6B2C1417A6267F0DCA1D51C689106F36BC781E3D0009A3A7",
-  "size": 83255296,
-  "notes": "- MAX Account: a licence with no e-mail can now add one right in E-Sys MAX (we e-mail you a 6-digit code), then MAX Account opens.\n- MAX Practice starts on PCs with UAC turned off.\n- Home\u0027s cable check no longer names the firewall on a PC without E-Sys.\n- Firewall fix is safer with several E-Sys versions: if one step fails, the other versions keep their rules.\n- No false firewall warning when the car\u0027s network is set to Private, or when you blocked E-Sys only on Wi-Fi.\n- The Demo banner\u0027s lock icon is read out by screen readers again.\n- Settings \u003E Look is now just E-Sys MAX\u0027s own look (Dark or Light). E-Sys\u0027s look stays on the Light | Dark switch on Home.\n- E-Sys MAX now explains three more E-Sys messages: a restart needed for a change, no diagnosis address, and car not found.\n- Codes, IDs and car addresses typed on a Japanese, Chinese or Korean keyboard are now accepted.\n- A recovery code pasted over two lines now works in the licence window too.\n- In E-Sys, FA codes, quick scripts, colours and car searches typed on those keyboards work too.\n- A folder pasted with quotes (Explorer\u0027s Copy as path) is accepted in Install settings.\n- Many smaller fixes.",
-  "published": "2026-12-04",
+  "version": "5.6.2",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.2-win-x64.msi",
+  "sha256": "B32732AA94FCAC7B10BBD49AD699A21247E74DCE6EAFB4B2799AE0FC7A5EFF7E",
+  "size": 82907136,
+  "notes": "E-Sys MAX 5.6.2\n\nNew\n- PSdZData menu (Home \u003E PSdZData \u003E Change): give each pack its own name (pencil or F2). Each pack shows a short check: complete or not, the Java it needs, and which E-Sys uses it.\n- Packs in X:\\psdzdata and X:\\Data\\psdzdata on any drive show in the menu right away, without the whole-PC search.\n- Older head-unit packs made for E-Sys 3.x show what they are for, and can be used with this E-Sys from the same menu.\n\nImproved\n- E-Sys 3.30 and 3.33 read PSdZData only from their Data folder. Home now shows the pack they really use and says so, instead of switching a setting they ignore.\n- \u0022Incompatible psdz job version\u0022 in E-Sys is now explained in plain words: the PSdZData is too old for this E-Sys version.\n- The PSdZData Change menu stays under its button while the card refreshes.\n\nYour licence and settings stay the same after updating.\n\nThank you for using E-Sys MAX.",
+  "published": "2026-12-05",
   "minimumVersion": "5.5.4",
   "channel": "beta"
 }
