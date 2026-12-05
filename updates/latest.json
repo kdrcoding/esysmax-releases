@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.5.9",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.5.9-win-x64.msi",
-  "sha256": "77443F80D5FF14B8CF089F167A950DC69B2C8C631CA3B2232FCC06FC2737AB8A",
-  "size": 86073344,
-  "notes": "E-Sys MAX 5.5.9\n\nNew\n- Settings on one page, in a clear order, with Backups \u0026 storage first. Changes are saved at once, and Backups shows when the newest copy was saved.\n- Badges: 157 badges, including weeks, months, years and comebacks, and a few nearly impossible specials. Each badge says what it counts and how far you are.\n\nImproved\n- E-Sys starts smoother: it no longer stops for a moment right after it starts while the setting names load. They now load in the background.\n- E-Sys messages: the start notices about long flashes (WAVE-11) and a newer E-Sys version now say in plain words that nothing is wrong, and 14 more E-Sys messages get plain help (a stopped job, an SVT that must be updated, the 64-bit E-Sys, open a TAL or FSC file first and more).\n- Launch list: versions that are ready to code show Ready in green. A version that needs attention says what to check (PSdZData or Java), and one click opens the fix. One folder is listed only once.\n- Car connection check: clearer words, and Check again is the main button.\n- Clearer launcher texts all around, and many small fixes.\n\nYour licence and settings stay the same after updating.\n\nThank you for using E-Sys MAX.",
-  "published": "2026-12-04",
+  "version": "5.6.1",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.1-win-x64.msi",
+  "sha256": "637969E70B75CD7A6B2C1417A6267F0DCA1D51C689106F36BC781E3D0009A3A7",
+  "size": 83255296,
+  "notes": "E-Sys MAX 5.6.1\n\nNew\n- New Settings: a short list (Backups \u0026 storage, General, Updates, Privacy, Shortcuts). Each opens on its own page, so it fits a laptop screen.\n- MAX Account: a licence with no e-mail can now add one right in E-Sys MAX (we e-mail you a 6-digit code), then MAX Account opens.\n- Japanese, Chinese and Korean keyboards: codes, IDs, car addresses, FA codes, quick scripts, colours and car searches typed on them are now accepted.\n\nImproved\n- Car connection check: finds an E-Sys version the Windows Firewall blocks even when other versions are allowed, and fixes it in one click. The fix is safer with several E-Sys versions.\n- Home\u0027s cable check turns amber when the firewall does not let every E-Sys version in, and no longer shows a false warning on a Private car network.\n- \u0022No car found\u0022 in E-Sys now points to the firewall fix, and three more E-Sys messages are explained in plain words.\n- Settings \u003E Look sets E-Sys MAX\u0027s own look (Dark or Light). E-Sys\u0027s look stays on the Light | Dark switch on Home.\n- MAX Practice starts on PCs with UAC turned off.\n- A recovery code pasted over two lines works, and a folder pasted with quotes is accepted in Install settings.\n- Better for screen readers, tooltips on small icon buttons show their words again, and many smaller fixes.\n\nYour licence and settings stay the same after updating.\n\nThank you for using E-Sys MAX.",
+  "published": "2026-12-05",
   "minimumVersion": "5.5.4",
   "channel": "main"
 }
