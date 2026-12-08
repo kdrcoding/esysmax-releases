@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.6.5",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.5-win-x64.msi",
-  "sha256": "B07A7625D00451349D430AFC90C87254148581FB37D897E20C9520F81F051E98",
-  "size": 86691840,
-  "notes": "E-Sys MAX 5.6.5\n\nNew\n- E-Sys MAX in Polish, French and Dutch: the launcher, the add-on inside E-Sys and the coding guide. Pick your language in Settings.\n\nImproved\n- A full disk now says \u0022the disk is full. Free some space and try again\u0022 on Windows in any language (German, Spanish, French, Italian, Portuguese, Romanian, Russian, Ukrainian, Turkish, Polish, Dutch, Czech, Hungarian, Greek, Swedish, Japanese, Korean, Chinese), instead of Windows\u0027 raw sentence.\n- Help in plain words for E-Sys message G249 (the SVT file must be updated, shown when no car is connected), in every language.\n- Help in plain words for E-Sys message C442 (E-Sys could not read the car\u0027s security status), in every language.\n- Home: no text is cut off any more in any language, also in a small window. Hover a status line to read it whole.\n- Help in plain words for E-Sys messages G176, G098, G179 and G022 on the FSC pages (type the address with 0x, such as 0x63, then press Identify), in every language.\n- A rare crash at start-up with a damaged saved file is fixed.",
-  "published": "2026-12-07",
+  "version": "5.6.6",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.6-win-x64.msi",
+  "sha256": "84DCCE44C4472C5FD654FF5E32EE10735981932FBA07D83DC7BDF4C1CA4B5FFD",
+  "size": 86761472,
+  "notes": "E-Sys MAX 5.6.6\n\nImproved\n- Flash assistant: works on E-Sys 24.06 in Comfort Mode too, and reads the right SVT actual and SVT target there.\n- Flash assistant: a job that would take modules out of the car is now stopped before it starts, with the modules named and what to do.\n- Flash assistant: when the target I-step has no parts for your car, the target is worked out again with Complete Flash.\n- Fault scan: Car report (PDF) and Used-car check are one click away.\n- Help in plain words for more E-Sys messages (C029, C030, C041, C058, C062, C066, C068, C074, C091, C324, C1001, C1002, C1003, C1007 and more), in every language.\n- The launcher\u0027s status bar no longer jumps up and down.\n- Saved SVT files are named by the button you pressed (SVT actual or SVT target).",
+  "published": "2026-12-08",
   "minimumVersion": "5.5.4",
   "channel": "beta"
 }
