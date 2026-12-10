@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.6.7",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.7-win-x64.msi",
-  "sha256": "093596F5A2769824B15013BF2C6F1693500B457991D08580B2A48ABD57774624",
-  "size": 86958080,
-  "notes": "E-Sys MAX 5.6.7\n\nNew\n- Home shows one useful tip per start (Car report, Used-car check, Re-apply my coding, Car recovery, Full backup, NCD compare) with one click to it. The x hides tips for good. Never shown while E-Sys is open.\n\nImproved\n- Help in plain words for more E-Sys messages (C214, G188, G324), with the steps that avoid them, in every language.\n- Open Connection no longer shows a red \u0022No car found\u0022 when you connect through a gateway URL.\n- The battery chip says \u0022KL30 reading...\u0022 while E-Sys holds the car connection, instead of looking broken.\n- The launcher\u0027s \u0022updated to\u0022 line in the status bar goes back to Ready after a few seconds, so it no longer looks stuck.\n- Security improvements.",
-  "published": "2026-12-09",
+  "version": "5.6.8",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.6.8-win-x64.msi",
+  "sha256": "BBD543EB5B7166BFD3753E7A2A1B9306E51B2C4753246BFB5EDFCF50A38705E6",
+  "size": 86634496,
+  "notes": "E-Sys MAX 5.6.8\n\nNew\n- Cheat sheets: E-Sys MAX now gives you one big BMW cheat sheet with every community code once. Put your own sheets in the folder any time; a sheet you delete stays deleted. The Cheat sheets window has an Open folder button.\n\nImproved\n- Full backup no longer stops when E-Sys asks which series and I-step to read the car with: it keeps E-Sys\u0027s own pick for the connected car, so the SVT and every module\u0027s coding are saved.\n- Full backup no longer pops up \u0022Disconnected\u0022 when E-Sys reconnects for a read, and its step bar follows the read.\n- Full backup steps you left out now show a dash, so they no longer look like steps still to come.\n- On E-Sys 22.10 and older, the fault scan, Full backup and FSC page no longer say E-Sys is still working after a finished coding while its \u0022TAL execution finished.\u0022 box is open.\n- Reading an FA no longer shows E-Sys\u0027s \u0022Runtime error occurred [C027]\u0022 box while the FA is activated.\n- Car recovery: a Full backup made without coding is no longer silently left out. It says which backup that is and to press Read the car now.\n- Coding history no longer counts the coding date as a change, in the version list and in the changes box.\n- Full backup no longer lists the report of a coding you did before it as one of its own notes.\n- Car recovery no longer takes a backup with a wrong future time as the backup of now.\n- Type and codes shows the type key from its start, and its hint on one clear line.\n- Retrofit steps mark option codes the car already has.\n- Type and codes comes into view on a scrolled Coding page.\n- FSC status says it in words when no module holds a feature code.\n- The battery and ignition chips no longer make the toolbar jump.\n- Buttons that cannot be used right now (for example during a Full backup) now clearly look off.\n- Help in plain words for more E-Sys messages (G099, G116), with the steps that fix them, in every language.\n- Fault scan: a clearer explanation when BMW\u0027s text for a fault code is not on the PC.\n- Security improvements.",
+  "published": "2026-12-10",
   "minimumVersion": "5.5.4",
   "channel": "beta"
 }
