@@ -1,10 +1,10 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.7.0",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.0-win-x64.msi",
-  "sha256": "FE8BABBFF68B93F56A9169F871EB2E3F5156477EA680926A8E8965AF77379E50",
-  "size": 89886720,
-  "notes": "- New: MAX Diag, a second app in the same install (desktop shortcut). Read and clear fault memory of every module with English texts, fault details and a saved report; live data with recording; injector values (read only); battery and service functions. One licence covers both.\n- E-Sys error help: more E-Sys messages explained under the message (wrong I-step form, object not found, PSdZData too new for this E-Sys).\n- Coding ideas: module names read cleanly again (\u0022optional\u0022 shown once).\n- FDL editor: no short freeze of E-Sys when the cheat sheets load; the Type and codes heading wraps instead of cutting.\n- Fault scan: code search texts updated.\n- FSC status: shorter reading line.\n- Practice car: believable intake and outside air temperatures.\n- All English setting names, setting help and fault texts are back.\n- Fixes and translations in all 13 languages.",
+  "version": "5.7.1",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.1-win-x64.msi",
+  "sha256": "D0915A32905C8686B9F952B92F05C6E0EAA06D836D0BD2EDD092F32D2CF0FC4E",
+  "size": 90296320,
+  "notes": "- MAX Diag: Connect works again (in 5.7.0 it stopped with \u0022not read\u0022 every time).\n- MAX Diag: \u0022Read again\u0022 and the Service functions / Service resets buttons no longer stay grey after use.\n- MAX Diag: when live data cannot save its recording file, it says so.",
   "published": "2026-12-12",
   "minimumVersion": "5.5.4",
   "channel": "beta"
