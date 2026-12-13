@@ -1,10 +1,10 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.7.2",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.2-win-x64.msi",
-  "sha256": "25F3C7F653E52FA060324E8B3A82A86FBC397DFB70F19A25448CF9753B053109",
-  "size": 90054656,
-  "notes": "- MAX Diag is now its own program (MAX Diag 1.1.3) with a new look, and it updates by itself without a new E-Sys MAX.\n- MAX Diag lets go of the car when E-Sys or another car tool connects, and a fault clear never stops in the middle of a module.\n- E-Sys MAX sends nothing to the car while MAX Diag or a Service window is connected to it.\n- MAX Diag: Report a problem from inside MAX Diag.\n- CAFD editor: groups BMW left unnamed show one short name and how many settings more, like E-Sys\u0027s own rows.\n- CAFD editor: names are upright and easier to read; names not from BMW are shown in red.\n- FDL editor: Export as text saves the whole open CAFD.\n- E-Sys help: \u0022No ZGW available\u0022 explained in plain words.",
+  "version": "5.7.3",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.3-win-x64.msi",
+  "sha256": "8C7D4F79BBAACA91C8BE9D46D5239FA8F51D309220E648E87AA2FFE8AD8F6B9F",
+  "size": 89952256,
+  "notes": "- MAX Diag: a small window shows \u0022Updating MAX Diag\u0022 while a new MAX Diag downloads, then it opens by itself; a second click no longer starts a second download.\n- MAX Diag: an older MAX Diag hands over to E-Sys MAX, which updates it and opens the new one.\n- MAX Diag: pinned to the taskbar, it keeps opening MAX Diag after an update.\n- MAX Diag: info memory on the Faults page and in the fault report; live data reads faster.\n- MAX Diag: About page in the side menu.\n- Fault scan: a second scan of the same car marks the faults that are new since the scan before.\n- Car writes wait while INPA, Tool32, NCS Expert, WinKFP, NFS, FSC-Tools or ISTA is open.\n- Car recovery: modules already coded back are unticked, so nothing is written twice.\n- SVT tree: part names no longer lose their last letter on E-Sys 26.10, and they are readable in E-Sys 25.10\u0027s own dark mode.\n- CAFD editor: a CAFD opened without its NCD says so plainly; unnamed groups show \u0022Group\u0022 and their number.",
   "published": "2026-12-13",
   "minimumVersion": "5.5.4",
   "channel": "beta"
