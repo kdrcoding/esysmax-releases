@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.7.1",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.1-win-x64.msi",
-  "sha256": "D0915A32905C8686B9F952B92F05C6E0EAA06D836D0BD2EDD092F32D2CF0FC4E",
-  "size": 90296320,
-  "notes": "- MAX Diag: Connect works again (in 5.7.0 it stopped with \u0022not read\u0022 every time).\n- MAX Diag: \u0022Read again\u0022 and the Service functions / Service resets buttons no longer stay grey after use.\n- MAX Diag: when live data cannot save its recording file, it says so.",
-  "published": "2026-12-12",
+  "version": "5.7.2",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.2-win-x64.msi",
+  "sha256": "25F3C7F653E52FA060324E8B3A82A86FBC397DFB70F19A25448CF9753B053109",
+  "size": 90054656,
+  "notes": "- MAX Diag is now its own program (MAX Diag 1.1.3) with a new look, and it updates by itself without a new E-Sys MAX.\n- MAX Diag lets go of the car when E-Sys or another car tool connects, and a fault clear never stops in the middle of a module.\n- E-Sys MAX sends nothing to the car while MAX Diag or a Service window is connected to it.\n- MAX Diag: Report a problem from inside MAX Diag.\n- CAFD editor: groups BMW left unnamed show one short name and how many settings more, like E-Sys\u0027s own rows.\n- CAFD editor: names are upright and easier to read; names not from BMW are shown in red.\n- FDL editor: Export as text saves the whole open CAFD.\n- E-Sys help: \u0022No ZGW available\u0022 explained in plain words.",
+  "published": "2026-12-13",
   "minimumVersion": "5.5.4",
   "channel": "beta"
 }
