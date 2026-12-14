@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.7.3",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.3-win-x64.msi",
-  "sha256": "8C7D4F79BBAACA91C8BE9D46D5239FA8F51D309220E648E87AA2FFE8AD8F6B9F",
-  "size": 89952256,
-  "notes": "- MAX Diag: a small window shows \u0022Updating MAX Diag\u0022 while a new MAX Diag downloads, then it opens by itself; a second click no longer starts a second download.\n- MAX Diag: an older MAX Diag hands over to E-Sys MAX, which updates it and opens the new one.\n- MAX Diag: pinned to the taskbar, it keeps opening MAX Diag after an update.\n- MAX Diag: info memory on the Faults page and in the fault report; live data reads faster.\n- MAX Diag: About page in the side menu.\n- Fault scan: a second scan of the same car marks the faults that are new since the scan before.\n- Car writes wait while INPA, Tool32, NCS Expert, WinKFP, NFS, FSC-Tools or ISTA is open.\n- Car recovery: modules already coded back are unticked, so nothing is written twice.\n- SVT tree: part names no longer lose their last letter on E-Sys 26.10, and they are readable in E-Sys 25.10\u0027s own dark mode.\n- CAFD editor: a CAFD opened without its NCD says so plainly; unnamed groups show \u0022Group\u0022 and their number.",
-  "published": "2026-12-13",
+  "version": "5.7.4",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.4-win-x64.msi",
+  "sha256": "0B16462E157E17E3EF675BB5BBBB05358D2CB37D9380751ED5582F539E9DB0D5",
+  "size": 90210304,
+  "notes": "- MAX Diag: a change to the car (output test, routine, fault clear) is sent once and never repeated by itself.\n- MAX Diag: service functions ask you to close ISTA, Tool32 or INPA as soon as they open.\n- MAX Diag: a double click no longer starts the same test twice; closing MAX Diag waits until a change has been sent.\n- MAX Diag: an output test whose start timed out is still handed back to the car.\n- MAX Diag: the Windows title bar is dark in the dark look.\n- MAX Diag: before a change it checks again that it is still talking to the same car.\n- Light look: tip titles, the Terms lines and some MAX Diag values are readable on the white background.\n- Shortcuts window: sharp row lines.\n- Coding: a plain-words help for \u0022There is no active condition parameter\u0022 (C046), in every language.\n- Coding ideas: clearer order lines.\n- Fewer error boxes: background jobs that fail no longer pop up a crash box, and crash boxes no longer stack.\n- E-Sys starts a little faster from E-Sys MAX.\n- Links open the same safe way everywhere.\n- Logs stay small (1 MB each).\n- Better protection of the installed files.\n- Translation fixes in several languages.\n- Copy for forum and Car report no longer freeze E-Sys when backups are on a network or USB drive.\n- Old E-Sys (3.30 / 22.x): features that need a newer E-Sys say so plainly instead of showing an error.\n- Job history: no lost lines when E-Sys and E-Sys MAX write at the same time.",
+  "published": "2026-12-14",
   "minimumVersion": "5.5.4",
   "channel": "beta"
 }
