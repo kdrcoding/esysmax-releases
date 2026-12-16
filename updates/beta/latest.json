@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.7.6",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.6-win-x64.msi",
-  "sha256": "AEB4E23FE2BCA162F44A708EA7C672FCBBF5E2DD287AB742C0CE13A0B4975BF2",
-  "size": 91439104,
-  "notes": "- New: after Move away, the old PC can switch to the free E-Sys MAX Demo with one click (it starts by itself right after the move). Your backups and your own coding files stay.\n- Dark look on all of E-Sys\u0027s tables: TAL-Processing (also its ECU tab), TAL filter, TAL status and the SVT filter window no longer show white or light blue cells.\n- Light look: grey hint text is darker and easier to read.\n- MAX Diag, E-series coding and Connection check fit the screen on small laptops and at 125 % or 150 % scaling (their bottom no longer goes under the taskbar).\n- Car recovery after a code back tells you to press Read the car now, then Compare, so you check the car as it is now.\n- E-Sys error help explains five more errors: G043, G066, G089, C056 and C656 (no backend server: coding does not need it).\n- The NCS coding button now says \u0022Open last coding read\u0022.\n- Better translations in all 13 languages.\n- Updated Terms of Use (2026-12-14): E-Sys MAX asks you once to accept them.\n- Shared coding files saved in an unusual text format are refused with a clear message instead of opening wrongly.\n- Blank-VIN warning on the coding screen, and darker list rows in the dark theme.",
-  "published": "2026-12-15",
+  "version": "5.7.7",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.7-win-x64.msi",
+  "sha256": "F622F104518733FE473D43646402FA67DC51189C3F7419F78D0F8FA92F299BDD",
+  "size": 91529216,
+  "notes": "- Open Connection no longer pauses E-Sys for half a second when it finds your car.\n- 15 new one-click codings in the cheat sheets: five flashes (G), lock the doors by themselves when you drive off or after a time (F and G), ECO PRO at start (F), cruise control distance (F, G01, G30), COMFORT\u002B and SPORT\u002B drive logic, and keep air recirculation on (MEMORY_UMLUFT).\n- MAX Diag: new Keys page (how many keys are learned, blocked or have comfort access), new Head unit apps page (NBT, NBT EVO or MGU) and a free MAX Screen for NBT download.\n- MAX Diag, Service functions, Service reset and E-series coding fit small laptop screens at 125 % and 150 % scaling.\n- Light look: option buttons show the picked choice clearly, and coloured notes are easier to read.\n- Tyre pressure card shows one unit word in your language.\n- Dark E-Sys: TAL-Processing no longer flashes white bars when it opens.\n- EDIABAS is also found in BMW\u0027s dealer diagnostic package folder.\n- Licence messages are shorter and shown in your language (all 13 languages).\n- The free Demo never replaces a full E-Sys MAX that another Windows user installed.\n- Improvements and better translations.",
+  "published": "2026-12-16",
   "minimumVersion": "5.7.4",
   "channel": "beta"
 }
