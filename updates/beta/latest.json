@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.7.7",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.7-win-x64.msi",
-  "sha256": "F622F104518733FE473D43646402FA67DC51189C3F7419F78D0F8FA92F299BDD",
-  "size": 91529216,
-  "notes": "- Open Connection no longer pauses E-Sys for half a second when it finds your car.\n- 15 new one-click codings in the cheat sheets: five flashes (G), lock the doors by themselves when you drive off or after a time (F and G), ECO PRO at start (F), cruise control distance (F, G01, G30), COMFORT\u002B and SPORT\u002B drive logic, and keep air recirculation on (MEMORY_UMLUFT).\n- MAX Diag: new Keys page (how many keys are learned, blocked or have comfort access), new Head unit apps page (NBT, NBT EVO or MGU) and a free MAX Screen for NBT download.\n- MAX Diag, Service functions, Service reset and E-series coding fit small laptop screens at 125 % and 150 % scaling.\n- Light look: option buttons show the picked choice clearly, and coloured notes are easier to read.\n- Tyre pressure card shows one unit word in your language.\n- Dark E-Sys: TAL-Processing no longer flashes white bars when it opens.\n- EDIABAS is also found in BMW\u0027s dealer diagnostic package folder.\n- Licence messages are shorter and shown in your language (all 13 languages).\n- The free Demo never replaces a full E-Sys MAX that another Windows user installed.\n- Improvements and better translations.",
-  "published": "2026-12-16",
+  "version": "5.7.8",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.8-win-x64.msi",
+  "sha256": "ABBCFC31E253B4C4FC4FC429BD9295228E9DEEA96D23CA268D939DD1E851BBDC",
+  "size": 91672576,
+  "notes": "- Coding check: after E-Sys MAX codes a module, it reads the coding back and shows \u0022written and checked\u0022, or names the value the car kept, with how to write it again.\n- PSdZData check finds the empty folders that unzip tools leave out of a pack (E-Sys shows no targets or cannot connect) and puts them back with one Fix it.\n- Sharper look: no dotted lines across the window in screenshots, crisp 1 px lines at 125 % and 150 %, and Home\u0027s garage and status texts fit without \u0022...\u0022.\n- Retrofit steps follow your car: only the modules the car has are asked for. U series and MINI J01 get the G-series list.\n- Car recovery lists the changed modules first.\n- CAFD editor: cheats are greyed, with one line why, when a BMW-signed coding file is open.\n- FDL-Editor: when E-Sys cannot open a file, the box explains the code (C012, C358) and what to do.\n- E-series and NCS coding windows show setting names in your language.\n- Full backup is faster on cars with twin modules.\n- The question before cheats, presets and the Script tab names each setting once, and airbag, belt and top-speed settings now ask first.\n- Dark E-Sys: the side bar is one colour again and its icons keep their sharp green.\n- MAX Diag: run-flat warning reset for cars without wheel sensors, tyre pressure modules of older F-series, more actuator tests on climate and gearbox modules, and the battery change steps in the new look with Register always in sight.\n- MAX Diag: Service and Functions open in MAX Diag when it is already running.\n- Improvements and better translations.",
+  "published": "2026-12-17",
   "minimumVersion": "5.7.4",
   "channel": "beta"
 }
