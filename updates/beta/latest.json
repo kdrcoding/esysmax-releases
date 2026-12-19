@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.7.9",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.7.9-win-x64.msi",
-  "sha256": "67BCB9F92C9A8E15C89429DED63F38294F1B2EABA2A8929B51F326C088039F08",
-  "size": 91779072,
-  "notes": "- MAX Diag: new Service history card reads the car\u0027s service items (oil, brakes, inspection) and its reset log.\n- MAX Diag: new Particulate filter card shows soot and ash load on diesel engines.\n- MAX Diag keeps the found car while it runs, so the next page connects faster.\n- MAX Diag: a fault read where no module answered no longer saves a report that says the car has no faults.\n- MAX Diag: a module restart or fault clear you said Yes to waits a few seconds instead of stopping when the battery reading starts again.\n- Ten more E-Sys error codes explained in plain words, with what to do.\n- Expert Mode \u003E Coding opens as soon as E-Sys\u0027s Coding page is ready instead of after a fixed wait.\n- Coding guide and coding ideas follow your car: only features its modules have, and a G20 gets only the G list.\n- Licence window opens on Activate when no trial is offered.\n- Start logo steps aside as soon as E-Sys shows its first window, and looks sharper.\n- Home garage: two cars are told apart by the end of their VIN.\n- Cloud copy shows the right file count for a newly picked folder.\n- NCS coding window: buttons line up when they wrap to a second row.\n- Improvements and better translations.",
-  "published": "2026-12-18",
+  "version": "5.8.0",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.0-win-x64.msi",
+  "sha256": "4682E17D004E98516D62D5212BC2E234E7705D6BAD672EC87E1F2CC9D7F9DD93",
+  "size": 91918336,
+  "notes": "- New FSC file check: an FSC file you pick in E-Sys is checked before E-Sys loads it (made for another car, wrong application) and the problem is said in plain words.\n- New coding ideas: iDrive start animation (NBT, NBT EVO, MGU) and the OBD-port alarm.\n- MAX Diag and E-Sys MAX on the same car: while E-Sys MAX codes or flashes, MAX Diag waits instead of talking to the car at the same time.\n- MAX Diag keeps one connection to the car for Service functions and Service resets.\n- Brake pad resets the cluster refuses are explained plainly.\n- Full backup, Save and code and Code several start faster when E-Sys\u0027s Coding page is already open.\n- A coding run no longer stops behind E-Sys\u0027s own reload question.\n- Code back from a backup names each module\u0027s coding file.\n- Remote cars: with no car in E-Sys\u0027s list, E-Sys MAX finds the car\u0027s VIN at the address you entered.\n- A failed update now offers Install, and waits when Windows is busy with another install.\n- Installing over a damaged Demo install no longer stops.\n- Start check finds more files that do not belong in E-Sys\u0027s Java folder.\n- Improvements and better translations.",
+  "published": "2026-12-19",
   "minimumVersion": "5.7.4",
   "channel": "beta"
 }
