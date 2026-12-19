@@ -2,13 +2,13 @@
 
 **E-Sys MAX** is a Windows E-Sys launcher and add-on for coding BMW F series and G series cars with BMW E-Sys
 (and MINI and Toyota Supra built on them). An E-Sys Ultra alternative, made by KDR Coding.
-**139,000+ coding settings in plain English, in 10 languages.**
+**142,000+ coding settings in plain English, in 13 languages.**
 
 [![Get E-Sys MAX](https://img.shields.io/badge/Get_it-esysmax.com%2Fbuy-e8772e?style=for-the-badge)](https://esysmax.com/buy)
 [![Lifetime $99](https://img.shields.io/badge/Lifetime-%2499_one_time-2b2b2b?style=for-the-badge)](https://esysmax.com/buy)
 [![Telegram](https://img.shields.io/badge/Telegram-t.me%2Fesysmax-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/esysmax)
 
-![E-Sys MAX home: your garage, the car's build and options, and every E-Sys version ready to launch](screenshots/home.png)
+![E-Sys MAX: BMW coding with E-Sys, in plain English](screenshots/banner.png)
 
 > **Like E-Sys MAX?** Tap the ⭐ **Star** button at the top of this page. It takes one second and helps other
 > BMW owners find it.
@@ -23,18 +23,53 @@
 
 ## What it does
 
-- **139,000+ E-Sys coding settings named in English**: G series settings that E-Sys shows as a dot get their name,
+- **142,000+ E-Sys coding settings named in English**: G series settings that E-Sys shows as a dot get their name,
   and 5,600+ option codes are named too
-- **10 languages**: English, German, Spanish, Italian, Russian, Romanian, Turkish, Japanese, Chinese and Korean
+- **13 languages**, so the app and its setting names read in your own language
 - Starts any E-Sys version with the right Java, memory and PSdZData; works over an ENET cable or a BMW ICOM
 - One-click coding changes (cheat sheets) and **what to code for a feature**: every module it needs
 - Vehicle order (VO) helper, FDL coding help, full backups and a history of every coding change
 - **Car recovery**: compare the car today with a full backup (vehicle order, coding, modules and faults)
 - Fault scan of every module with 9,000+ codes explained, **service reset** and service functions
 - Car report as a PDF: options, modules and coding of the car
+- **MAX Diag**: fault memory, live data, injectors, actuator tests and service resets
+- **MAX Practice**: a practice BMW with 41 lessons to learn coding safely
 - **Badges and levels**: real coding work earns badges and a rank, from bronze up to mythic
 
+## New in E-Sys MAX
+
+### MAX Diag: diagnosis inside E-Sys MAX
+Fault memory of every module in your language, live engine data with a trend line, injector values,
+actuator tests, service functions and resets. Reads are safe; anything that writes asks first.
+
+![MAX Diag: diagnosis inside E-Sys MAX](screenshots/max-diag-banner.jpg)
+
+| Overview | Faults |
+|---|---|
+| ![MAX Diag overview: battery, modules and faults of the connected car](screenshots/max-diag-overview.jpg) | ![MAX Diag faults with meanings](screenshots/max-diag-faults.jpg) |
+| **Live data** | **Service** |
+| ![MAX Diag live engine data](screenshots/max-diag-live.jpg) | ![MAX Diag service functions](screenshots/max-diag-service.jpg) |
+
+### MAX Practice: learn BMW coding without touching your car
+A practice BMW that E-Sys connects to like a real car. 41 lessons in 6 levels: read faults, find the
+outdated module, fix lost coding and more. Your car is never touched.
+
+![MAX Practice: 41 lessons, 6 levels, a practice BMW](screenshots/max-practice-banner.jpg)
+
+More: [esysmax.com/max-diag](https://esysmax.com/max-diag) · [esysmax.com/max-practice](https://esysmax.com/max-practice)
+
 ## Screenshots
+
+![E-Sys MAX home: your garage, the car's build and options, and every E-Sys version ready to launch](screenshots/home.png)
+
+### Ready-made coding changes (cheat sheets)
+![Cheat sheets: what each change does, which module and CAFD](screenshots/cheat-sheets.jpg)
+
+### CAFD editor: every setting named
+![CAFD editor with English setting names and a search](screenshots/cafd-editor.jpg)
+
+### Fault scan with meanings
+![Fault scan of every module, with what each code means and its state](screenshots/fault-scan.jpg)
 
 ### Start in 3 steps
 ![Your first change in 3 steps](screenshots/first-steps.png)
