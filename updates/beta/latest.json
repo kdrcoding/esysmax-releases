@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.8.1",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.1-win-x64.msi",
-  "sha256": "3B7F24544B6C68593562904CEE0BA3D6DFD6E10484C4CB458964A2422972B93C",
-  "size": 91521024,
-  "notes": "- New PSdZData packs on E-Sys 22.06, 24.06 and 25.10: E-Sys now really starts on Java 17 when the pack needs it, so the I-steps and TAL work again. A new Settings row lets you choose Java for these E-Sys versions: Automatic (recommended), E-Sys\u0027s own Java, or Java 17.\n- PSdZData: a pack folder with any name works now, also a partial pack. Your folder is never renamed, moved or copied.\n- An old PSdZData pack (for example March 2018 on E-Sys 22.06) can be used after one short question, with help for E-Sys 3.30 when that fits better.\n- Updates: when an install ends without the program in place, the message says plainly what to do instead of \u0022Windows cannot find\u0022.\n- Start check: one plain line with the fix when E-Sys cannot write to its folder, its drive is almost full, or its folder name has letters E-Sys cannot read.\n- MAX Diag: one connection for every function, Copy puts the whole fault list on the clipboard, air suspension faults sort under Chassis, and MAX Diag has its own icon.\n- First start: one clear \u0022I have a licence or code\u0022 button.\n- Message boxes keep their buttons in view on small screens.\n- Improvements and better translations.",
-  "published": "2026-12-20",
+  "version": "5.8.2",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.2-win-x64.msi",
+  "sha256": "DC6E5F48FBCEF7ECF8C288948477147C8992C5F1135D420A222FA2B3360EA0CF",
+  "size": 91987968,
+  "notes": "- Full backup is faster: each module\u0027s read ends as soon as its files are ready, and the Coding page is back as after a plain Read SVT when the backup is done.\n- Connection check: finds a cable adapter that loses to another network adapter, power saving on the cable adapter, and a slow link, each with a one-press fix.\n- MAX Diag and EDIABAS: a plain message when EDIABAS files from two versions are mixed, and a stuck EDIABAS job is noticed and ended instead of holding the connection.\n- MAX Account opens from the launcher, or sends you a sign-in link by e-mail.\n- First start: What\u0027s new no longer opens over the first screen of a new install.\n- Updates now repair an install whose program files went missing, instead of ending with nothing installed.\n- Improvements and better translations.",
+  "published": "2026-12-21",
   "minimumVersion": "5.7.4",
   "channel": "beta"
 }
