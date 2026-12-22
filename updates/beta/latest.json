@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.8.2",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.2-win-x64.msi",
-  "sha256": "DC6E5F48FBCEF7ECF8C288948477147C8992C5F1135D420A222FA2B3360EA0CF",
-  "size": 91987968,
-  "notes": "- Full backup is faster: each module\u0027s read ends as soon as its files are ready, and the Coding page is back as after a plain Read SVT when the backup is done.\n- Connection check: finds a cable adapter that loses to another network adapter, power saving on the cable adapter, and a slow link, each with a one-press fix.\n- MAX Diag and EDIABAS: a plain message when EDIABAS files from two versions are mixed, and a stuck EDIABAS job is noticed and ended instead of holding the connection.\n- MAX Account opens from the launcher, or sends you a sign-in link by e-mail.\n- First start: What\u0027s new no longer opens over the first screen of a new install.\n- Updates now repair an install whose program files went missing, instead of ending with nothing installed.\n- Improvements and better translations.",
-  "published": "2026-12-21",
+  "version": "5.8.3",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.3-win-x64.msi",
+  "sha256": "AE6ABD914462FA7805DF08296ACEA98E084D2DB73D152456F4B5E6250ACFC705",
+  "size": 91828224,
+  "notes": "- Coding: Save and code, battery registration and Fit a new module use the SVT only when Read SVT really finished on this connection.\n- Full backup says how many modules have coding missing, and a backup with gaps is not counted as today\u0027s backup before a flash. A coding file that was cut short is never coded back.\n- Fit a new module: Check again reads the SVT and the vehicle order as they are now.\n- E-Sys error help explains 20 more messages in plain words, with what to do.\n- Connection check: when EDIABAS files from two versions are mixed, one button puts the matching set in place, with Undo.\n- Home: one MAX Diag button, and Functions is now Tools.\n- PSdZData is found one folder deeper and under any folder name.\n- Updates no longer say Windows is busy when nothing is being installed.\n- Coding ideas follow the car that is connected. New preset: assisted driving view in the cluster.\n- Improvements and better translations.",
+  "published": "2026-12-22",
   "minimumVersion": "5.7.4",
   "channel": "beta"
 }
