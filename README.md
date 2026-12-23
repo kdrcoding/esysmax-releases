@@ -6,7 +6,7 @@
 
 [![Get E-Sys MAX](https://img.shields.io/badge/Get_it-esysmax.com%2Fbuy-e8772e?style=for-the-badge)](https://esysmax.com/buy)
 [![Lifetime $99](https://img.shields.io/badge/Lifetime-%2499_one_time-2b2b2b?style=for-the-badge)](https://esysmax.com/buy)
-[![Telegram](https://img.shields.io/badge/Telegram-t.me%2Fesysmax-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/esysmax)
+[![Telegram group](https://img.shields.io/badge/Telegram-Questions%20group-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Esysmaxchat)
 
 ![E-Sys MAX: BMW coding with E-Sys, in plain English](screenshots/banner.png)
 
@@ -108,7 +108,9 @@ More: [esysmax.com/max-diag](https://esysmax.com/max-diag) · [esysmax.com/max-p
 - Guides: [BMW E-Sys coding](https://esysmax.com/bmw-e-sys-coding), [E-Sys cheat sheets](https://esysmax.com/e-sys-cheat-sheets),
   [E-Sys launcher](https://esysmax.com/e-sys-launcher), [E-Sys Ultra alternative](https://esysmax.com/e-sys-ultra-alternative),
   [coding by series](https://esysmax.com/bmw-coding-by-series)
-- Support and news: [@EsysMaxbot](https://t.me/EsysMaxbot) and [t.me/esysmax](https://t.me/esysmax) on Telegram
+- Questions: ask other users in the [Telegram group](https://t.me/Esysmaxchat)
+- Licences and payments: [@EsysMaxbot](https://t.me/EsysMaxbot)
+- News only: [t.me/esysmax](https://t.me/esysmax)
 
 ---
 
