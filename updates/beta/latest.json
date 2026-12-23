@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.8.3",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.3-win-x64.msi",
-  "sha256": "AE6ABD914462FA7805DF08296ACEA98E084D2DB73D152456F4B5E6250ACFC705",
-  "size": 91828224,
-  "notes": "- Coding: Save and code, battery registration and Fit a new module use the SVT only when Read SVT really finished on this connection.\n- Full backup says how many modules have coding missing, and a backup with gaps is not counted as today\u0027s backup before a flash. A coding file that was cut short is never coded back.\n- Fit a new module: Check again reads the SVT and the vehicle order as they are now.\n- E-Sys error help explains 20 more messages in plain words, with what to do.\n- Connection check: when EDIABAS files from two versions are mixed, one button puts the matching set in place, with Undo.\n- Home: one MAX Diag button, and Functions is now Tools.\n- PSdZData is found one folder deeper and under any folder name.\n- Updates no longer say Windows is busy when nothing is being installed.\n- Coding ideas follow the car that is connected. New preset: assisted driving view in the cluster.\n- Improvements and better translations.",
-  "published": "2026-12-22",
+  "version": "5.8.4",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.4-win-x64.msi",
+  "sha256": "8CB7D4DD2232D242CB9E588F972C9A0978864C0B444BD29CCF4AC8740743BD08",
+  "size": 93286400,
+  "notes": "- MAX Diag saves every fault read by itself, also when the car is disconnected.\n- MAX Diag: after Clear faults, the next read shows which faults came back and how many are gone.\n- MAX Diag reads E-series cars over a K\u002BDCAN cable: modules and faults, read only. New logo.\n- MAX Diag: the battery shows \u0022-\u0022 when the sensor sends no value, a missing EDIABAS file is named, and English fault texts are tried again.\n- Car recovery: a module where only the coding date changed is no longer offered to code back. A full backup with fresh coding is always listed.\n- FDL-Editor: Set value refuses a value that does not fit the setting, and Undo puts back only what was really changed.\n- Coding ideas show only what fits the modules in your car.\n- After you open E-Sys, the launcher says in one line when E-Sys had a problem starting.\n- Updates: E-Sys MAX says so when an update did not install and what to do, and a late failure puts the old version back.\n- After an update the coding tools arrive right away.\n- Service resets: all items in one clear list.\n- Improvements and better translations.",
+  "published": "2026-12-23",
   "minimumVersion": "5.7.4",
   "channel": "beta"
 }
