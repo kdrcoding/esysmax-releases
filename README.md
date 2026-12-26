@@ -8,7 +8,8 @@
 [![Lifetime $99](https://img.shields.io/badge/Lifetime-%2499_one_time-2b2b2b?style=for-the-badge)](https://esysmax.com/buy)
 [![Telegram group](https://img.shields.io/badge/Telegram-Questions%20group-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Esysmaxchat)
 
-![E-Sys MAX: BMW coding with E-Sys, in plain English](screenshots/banner.png)
+<!-- Pictures come from esysmax.com on purpose: raw.githubusercontent.com often answers 503 and leaves them broken. -->
+![E-Sys MAX: BMW coding with E-Sys, in plain English](https://esysmax.com/assets/img/og.png)
 
 > **Like E-Sys MAX?** Tap the ⭐ **Star** button at the top of this page. It takes one second and helps other
 > BMW owners find it.
@@ -42,64 +43,64 @@
 Fault memory of every module in your language, live engine data with a trend line, injector values,
 actuator tests, service functions and resets. Reads are safe; anything that writes asks first.
 
-![MAX Diag: diagnosis inside E-Sys MAX](screenshots/max-diag-banner.jpg)
+![MAX Diag: diagnosis inside E-Sys MAX](https://esysmax.com/assets/img/max-diag-og.jpg)
 
 | Overview | Faults |
 |---|---|
-| ![MAX Diag overview: battery, modules and faults of the connected car](screenshots/max-diag-overview.jpg) | ![MAX Diag faults with meanings](screenshots/max-diag-faults.jpg) |
+| ![MAX Diag overview: battery, modules and faults of the connected car](https://esysmax.com/assets/img/max-diag-overview.jpg) | ![MAX Diag faults with meanings](https://esysmax.com/assets/img/max-diag-faults.jpg) |
 | **Live data** | **Service** |
-| ![MAX Diag live engine data](screenshots/max-diag-live.jpg) | ![MAX Diag service functions](screenshots/max-diag-service.jpg) |
+| ![MAX Diag live engine data](https://esysmax.com/assets/img/max-diag-live.jpg) | ![MAX Diag service functions](https://esysmax.com/assets/img/max-diag-service.jpg) |
 
 ### MAX Practice: learn BMW coding without touching your car
 A practice BMW that E-Sys connects to like a real car. 41 lessons in 6 levels: read faults, find the
 outdated module, fix lost coding and more. Your car is never touched.
 
-![MAX Practice: 41 lessons, 6 levels, a practice BMW](screenshots/max-practice-banner.jpg)
+![MAX Practice: 41 lessons, 6 levels, a practice BMW](https://esysmax.com/assets/img/max-practice-og.jpg)
 
 More: [esysmax.com/max-diag](https://esysmax.com/max-diag) · [esysmax.com/max-practice](https://esysmax.com/max-practice)
 
 ## Screenshots
 
-![E-Sys MAX home: your garage, the car's build and options, and every E-Sys version ready to launch](screenshots/home.png)
+![E-Sys MAX home: your garage, the car's build and options, and every E-Sys version ready to launch](https://esysmax.com/assets/img/github/home.png)
 
 ### Ready-made coding changes (cheat sheets)
-![Cheat sheets: what each change does, which module and CAFD](screenshots/cheat-sheets.jpg)
+![Cheat sheets: what each change does, which module and CAFD](https://esysmax.com/assets/img/hero-cheats.jpg)
 
 ### CAFD editor: every setting named
-![CAFD editor with English setting names and a search](screenshots/cafd-editor.jpg)
+![CAFD editor with English setting names and a search](https://esysmax.com/assets/img/cafd-front.jpg)
 
 ### Fault scan with meanings
-![Fault scan of every module, with what each code means and its state](screenshots/fault-scan.jpg)
+![Fault scan of every module, with what each code means and its state](https://esysmax.com/assets/img/hero-faults.jpg)
 
 ### Start in 3 steps
-![Your first change in 3 steps](screenshots/first-steps.png)
+![Your first change in 3 steps](https://esysmax.com/assets/img/github/first-steps.png)
 
 ### Every setting with a name and a plain explanation
-![FDL editor with English setting names and explanations](screenshots/fdl-editor-names.png)
+![FDL editor with English setting names and explanations](https://esysmax.com/assets/img/github/fdl-editor-names.png)
 
 ### What to code for a feature
-![Every module a feature needs, with the settings to change](screenshots/what-to-code.png)
+![Every module a feature needs, with the settings to change](https://esysmax.com/assets/img/github/what-to-code.png)
 
 ### Vehicle order (VO) helper
-![Type key, build date and option codes of the car](screenshots/vehicle-order.png)
+![Type key, build date and option codes of the car](https://esysmax.com/assets/img/github/vehicle-order.png)
 
 ### Coding history: see what changed and put it back
-![Every saved version of a module, compared setting by setting](screenshots/coding-history.png)
+![Every saved version of a module, compared setting by setting](https://esysmax.com/assets/img/github/coding-history.png)
 
 ### Service reset
-![Service items read from the car, each with a Reset button](screenshots/service-reset.png)
+![Service items read from the car, each with a Reset button](https://esysmax.com/assets/img/github/service-reset.png)
 
 ### Service functions
-![Parking brake service position, gearbox adaptation reset and more](screenshots/service-functions.png)
+![Parking brake service position, gearbox adaptation reset and more](https://esysmax.com/assets/img/github/service-functions.png)
 
 ### Car report (PDF)
-![Car report with options, modules and coding](screenshots/car-report.png)
+![Car report with options, modules and coding](https://esysmax.com/assets/img/github/car-report.png)
 
 ### Module names right in E-Sys
-![E-Sys SVT with module names and NCD files](screenshots/svt-ncd.png)
+![E-Sys SVT with module names and NCD files](https://esysmax.com/assets/img/github/svt-ncd.png)
 
 ### Badges and levels
-![Badges page: level, points and badges earned by real coding work](screenshots/badges.png)
+![Badges page: level, points and badges earned by real coding work](https://esysmax.com/assets/img/github/badges.png)
 
 <sub>Screenshots use demo cars with made-up VINs.</sub>
 
