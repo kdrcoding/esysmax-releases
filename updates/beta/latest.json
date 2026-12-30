@@ -1,11 +1,11 @@
 {
   "product": "E-Sys MAX",
-  "version": "5.8.8",
-  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.8-win-x64.msi",
-  "sha256": "2C0C465A5F447CFA291F4FCD48A401CD15DE1A04A107ECD1C79C37D829122E0C",
-  "size": 94580736,
-  "notes": "- After this update, start E-Sys MAX, E-Sys and MAX Diag once at home with internet. After that they work at the car without internet, up to 7 days as before.\n- Clear faults, Restart modules, Change a setting, Apply cheats, Ambient colours and MAX Diag now get their car tools online once after each update, like coding already did. Reading the car works without this step.\n- If the tools arrive while you press a button, nothing is changed in the car yet: E-Sys MAX asks you to press it again.\n- The launcher tells you on its home page when the car tools of this version are not on your PC yet, so you know before you drive to the car.\n- If MAX Diag does not open after a failed update, the version already on your PC opens instead.\n- Improvements and better translations in 13 languages.",
-  "published": "2026-12-27",
-  "minimumVersion": "5.7.4",
+  "version": "5.8.9",
+  "installer": "https://licence.esysmax.com/license/installer/E-Sys-Max-5.8.9-win-x64.msi",
+  "sha256": "7D1A8CDAF0047C30CD3E4289428FEA171D35A8B971DA5244FF09729F7D3F3F99",
+  "size": 94679040,
+  "notes": "- Show what to code: after you change the vehicle order with Edit FA and write it, it opens right away and no longer asks you to read the SVT again.\n- Updates: an E-Sys that is coding or flashing is never asked to close, and setup looks once more for an open E-Sys right before it installs.\n- Connection check: the car\u0027s network connection is not changed while E-Sys or another program is working with the car.\n- After you connect another car, the tools always go by that car\u0027s own SVT and fault list. If the car changed during a job, they stop and say so.\n- Clear faults: when it was stopped, it says so.\n- Settings panel and ambient colours: a value goes only into the file it was opened for, and one that could not be set stays in its box.\n- Battery registration and Ignition: when the car\u0027s answer is not clear, it says \u0022not sure\u0022 instead of \u0022not done\u0022.\n- Backups and coding files that are damaged or cut off are recognised, and your good copy stays.\n- Your settings are kept when they cannot be read for a moment.\n- Improvements and better translations in 13 languages.",
+  "published": "2026-12-30",
+  "minimumVersion": "5.8.8",
   "channel": "beta"
 }
